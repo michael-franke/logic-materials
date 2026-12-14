@@ -121,3 +121,14 @@ list_title: " "
 
 - [handout information theory]({{ site.baseurl }}{% link 01-handouts/07-handout-info-theory.pdf  %})
 - [cheat sheet information theory]({{ site.baseurl }}{% link 01-handouts/07-cheat-sheet-info-theory.pdf  %})
+
+# 7. Relevance-guided information compression
+
+### Content covered:
+
+- rate-distortion theory
+- information-bottleneck approach
+
+### Material:
+
+- [handout relevance-guided info compression]({{ site.baseurl }}{% link 01-handouts/08-handout-InfoBottleneck-RDT.pdf  %})
